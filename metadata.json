@@ -1,0 +1,6 @@
+{
+  "name": "WorldBridge Partners - Global Executive Search & Talent Consulting",
+  "description": "Enterprise website for WorldBridge Partners (WBP), connecting extraordinary leadership talent to dynamic organizations worldwide through executive search, industry expertise, and talent consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
